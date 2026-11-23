@@ -10,6 +10,9 @@ public class skeletskript : MonoBehaviour
     [SerializeField] public float attackRange = 6f;
     [SerializeField] private int momentSped = 2;
     [SerializeField] public static float damage = 20f;
+    // progektil
+    [SerializeField] private GameObject progektioOrigen;
+    [SerializeField] private GameObject pill;
     
     [SerializeField] public Animator animator;
     
@@ -114,17 +117,17 @@ public class skeletskript : MonoBehaviour
             //animator.Play("", 0, 0f);
             //yield return null;
             //while (!animator.GetCurrentAnimatorStateInfo(0).IsName(""))
-           // {
+            // {
 
-                //yield return null;
-           // }
+            //yield return null;
+            // }
             //while (animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
             //{
 
             //    yield return null;
             //}
             //animator.Play("idol", 0, 0f);
-
+            Instantiate(pill,progektioOrigen.transform.position, transform.rotation);
 
             yield return new WaitForSeconds(0.5f);
 
