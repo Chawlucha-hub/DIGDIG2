@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2621994103549761745}
   - component: {fileID: 8017775642675461358}
   - component: {fileID: 3683947106502677242}
-  m_Layer: 0
+  m_Layer: 6
   m_Name: pilskelet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31,7 +31,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.1, y: 0.1, z: 0.1}
+  m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 1
   m_Children: []
   m_Father: {fileID: 0}
@@ -85,7 +85,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -9095717837082945937, guid: 207ee8102dd4143d288186ef0be518ee, type: 3}
+  m_Sprite: {fileID: -1057183436, guid: fa3ef3a66e27c5646b9785d8b8fb658b, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -112,7 +112,7 @@ CapsuleCollider2D:
     m_Bits: 0
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 64
   m_LayerOverridePriority: 0
   m_ForceSendLayers:
     serializedVersion: 2
@@ -130,8 +130,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 1, y: 2}
+  m_Offset: {x: -0.003079061, y: -0.25220406}
+  m_Size: {x: 0.043644898, y: 0.57647896}
   m_Direction: 0
 --- !u!114 &2621994103549761745
 MonoBehaviour:
@@ -148,6 +148,7 @@ MonoBehaviour:
   speed: 7
   damage: 5
   animator: {fileID: 3683947106502677242}
+  destrying: 0
   enemyLayer:
     serializedVersion: 2
     m_Bits: 64

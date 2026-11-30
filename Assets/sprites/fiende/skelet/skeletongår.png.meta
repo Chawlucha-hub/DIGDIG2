@@ -1,0 +1,235 @@
+fileFormatVersion: 2
+guid: 1bc3efd9c4e57e149a40e2c478a06abe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -572820146133131607
+    second: Skeleton_sprite_sheet_0
+  - first:
+      213: -5065862822447999411
+    second: Skeleton_sprite_sheet_1
+  - first:
+      213: 8953693750612855625
+    second: Skeleton_sprite_sheet_2
+  - first:
+      213: -1123903591442398783
+    second: Skeleton_sprite_sheet_3
+  - first:
+      213: 7048490122135539743
+    second: Skeleton_sprite_sheet_4
+  - first:
+      213: 1578956206579913164
+    second: Skeleton_sprite_sheet_5
+  - first:
+      213: -3992854448693344850
+    second: Skeleton_sprite_sheet_6
+  - first:
+      213: 2350902804565353574
+    second: Skeleton_sprite_sheet_7
+  - first:
+      213: -8775135847683484359
+    second: Skeleton_sprite_sheet_8
+  - first:
+      213: -8581344845154065880
+    second: Skeleton_sprite_sheet_9
+  - first:
+      213: 8690815442056342441
+    second: Skeleton_sprite_sheet_10
+  - first:
+      213: -4491025265960423220
+    second: Skeleton_sprite_sheet_11
+  - first:
+      213: -6734903530103049660
+    second: Skeleton_sprite_sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 161
+        width: 45
+        height: 52
+      alignment: 9
+      pivot: {x: 0.541966, y: 0.5928383}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae1c8dac1fec08f0800000000000000
+      internalID: -572820146133131607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 87
+        width: 45
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5410409, y: 0.5519084}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935970f6074783680800000000000000
+      internalID: -8775135847683484359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 8
+        width: 45
+        height: 52
+      alignment: 9
+      pivot: {x: 0.53970546, y: 0.5755931}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82266794450f8e880800000000000000
+      internalID: -8581344845154065880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7dfe187dcdc9fc44fb5a8ed424ede566
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skeleton_sprite_sheet_0: -572820146133131607
+      Skeleton_sprite_sheet_1: -5065862822447999411
+      Skeleton_sprite_sheet_10: 8690815442056342441
+      Skeleton_sprite_sheet_11: -4491025265960423220
+      Skeleton_sprite_sheet_12: -6734903530103049660
+      Skeleton_sprite_sheet_2: 8953693750612855625
+      Skeleton_sprite_sheet_3: -1123903591442398783
+      Skeleton_sprite_sheet_4: 7048490122135539743
+      Skeleton_sprite_sheet_5: 1578956206579913164
+      Skeleton_sprite_sheet_6: -3992854448693344850
+      Skeleton_sprite_sheet_7: 2350902804565353574
+      Skeleton_sprite_sheet_8: -8775135847683484359
+      Skeleton_sprite_sheet_9: -8581344845154065880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,330 @@
+fileFormatVersion: 2
+guid: 61c67649188a776489eda664211c005a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -572820146133131607
+    second: Skeleton_sprite_sheet_0
+  - first:
+      213: -5065862822447999411
+    second: Skeleton_sprite_sheet_1
+  - first:
+      213: 8953693750612855625
+    second: Skeleton_sprite_sheet_2
+  - first:
+      213: -1123903591442398783
+    second: Skeleton_sprite_sheet_3
+  - first:
+      213: 7048490122135539743
+    second: Skeleton_sprite_sheet_4
+  - first:
+      213: 1578956206579913164
+    second: Skeleton_sprite_sheet_5
+  - first:
+      213: -3992854448693344850
+    second: Skeleton_sprite_sheet_6
+  - first:
+      213: 2350902804565353574
+    second: Skeleton_sprite_sheet_7
+  - first:
+      213: -8775135847683484359
+    second: Skeleton_sprite_sheet_8
+  - first:
+      213: -8581344845154065880
+    second: Skeleton_sprite_sheet_9
+  - first:
+      213: 8690815442056342441
+    second: Skeleton_sprite_sheet_10
+  - first:
+      213: -4491025265960423220
+    second: Skeleton_sprite_sheet_11
+  - first:
+      213: -6734903530103049660
+    second: Skeleton_sprite_sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: skeletonshuter_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 163
+        width: 45
+        height: 50
+      alignment: 9
+      pivot: {x: 0.54688346, y: 0.57789916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b719b400765e82b48b46e39810375223
+      internalID: 976846913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeletonshuter_1
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 172
+        width: 59
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5264476, y: 0.33875915}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0a65fc8acdf9ffe4e8ccf3794b1ec5c0
+      internalID: -843345682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeletonshuter_2
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 166
+        width: 29
+        height: 86
+      alignment: 9
+      pivot: {x: 0.6900529, y: 0.2727803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 39b1b9f497d55b044b4f15b69a74055f
+      internalID: -213160141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeletonshuter_3
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 158
+        width: 24
+        height: 78
+      alignment: 9
+      pivot: {x: 0.6357015, y: 0.40685645}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 13f8e5c106ca19a47ad66f299b1b7afd
+      internalID: -1432081921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeletonshuter_4
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 158
+        width: 28
+        height: 73
+      alignment: 9
+      pivot: {x: 0.72368294, y: 0.438227}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 911f068a98d381440aff8cd40da2522e
+      internalID: -881189220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeletonshuter_5
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 172
+        width: 51
+        height: 50
+      alignment: 9
+      pivot: {x: 0.44397572, y: 0.33491457}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b0e1bb01f975a5b4aa605f977668d38f
+      internalID: 1729318613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: skeletonshuter_6
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 161
+        width: 44
+        height: 50
+      alignment: 9
+      pivot: {x: 0.5508242, y: 0.57454133}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c52177beb92e9c54a8560429099d8edd
+      internalID: -1593811747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7dfe187dcdc9fc44fb5a8ed424ede566
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skeleton_sprite_sheet_0: -572820146133131607
+      Skeleton_sprite_sheet_1: -5065862822447999411
+      Skeleton_sprite_sheet_10: 8690815442056342441
+      Skeleton_sprite_sheet_11: -4491025265960423220
+      Skeleton_sprite_sheet_12: -6734903530103049660
+      Skeleton_sprite_sheet_2: 8953693750612855625
+      Skeleton_sprite_sheet_3: -1123903591442398783
+      Skeleton_sprite_sheet_4: 7048490122135539743
+      Skeleton_sprite_sheet_5: 1578956206579913164
+      Skeleton_sprite_sheet_6: -3992854448693344850
+      Skeleton_sprite_sheet_7: 2350902804565353574
+      Skeleton_sprite_sheet_8: -8775135847683484359
+      Skeleton_sprite_sheet_9: -8581344845154065880
+      skeletonshuter_0: 976846913
+      skeletonshuter_1: -843345682
+      skeletonshuter_2: -213160141
+      skeletonshuter_3: -1432081921
+      skeletonshuter_4: -881189220
+      skeletonshuter_5: 1729318613
+      skeletonshuter_6: -1593811747
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

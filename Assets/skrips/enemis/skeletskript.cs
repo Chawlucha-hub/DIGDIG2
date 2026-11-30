@@ -61,17 +61,23 @@ public class skeletskript : MonoBehaviour
                 
                 if (hit2D.collider.name == "Player")
                 {
-                    gameObject.transform.rotation = Quaternion.Euler(0f, 0f, angle);
+                    gameObject.transform.rotation = Quaternion.Euler(0f, 0f, angle - 90f);
                     if (distanceToPlayer < cirkelTwoClose)
                     {
                         Run = true;
                         rb.linearVelocity = -playerDir * momentSped;
-                        StartCoroutine(ExampleCoroutine());
+
+                        if (conterstated == false)
+                        {
+                            conterstated = true;
+
+                            StartCoroutine(ExampleCoroutine());
+                        }
                     }
                     else if ((rethtplayer == true) && (distanceToPlayer <= attackRange))
                     {
                         attakrech = true;
-                        //animator.SetBool("går", false);
+                        animator.SetBool("går", false);
                         rethtplayer = true;
                         rb.linearVelocity = Vector2.zero;
 
@@ -103,7 +109,7 @@ public class skeletskript : MonoBehaviour
                         jagar = true;
                         rb.linearVelocity = playerDir * momentSped;
                         rethtplayer = false;
-                        //animator.SetBool("går", true);
+                        animator.SetBool("går", true);
                     }
                 }
 
@@ -112,22 +118,28 @@ public class skeletskript : MonoBehaviour
 
         IEnumerator ExampleCoroutine()
         {
-            //animator.SetBool("går", false);
-            //yield return null;
-            //animator.Play("", 0, 0f);
-            //yield return null;
-            //while (!animator.GetCurrentAnimatorStateInfo(0).IsName(""))
-            // {
+            animator.SetBool("går", false);
+            yield return null;
+            animator.Play("skeletshyter", 0, 0f);
+            yield return null;
+            while (!animator.GetCurrentAnimatorStateInfo(0).IsName("skeletshyter"))
+             {
 
-            //yield return null;
-            // }
-            //while (animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
-            //{
+            yield return null;
+             }
+            while (animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 0.5f)
+            {
 
-            //    yield return null;
-            //}
-            //animator.Play("idol", 0, 0f);
-            Instantiate(pill,progektioOrigen.transform.position, transform.rotation);
+                yield return null;
+            }
+            Instantiate(pill, progektioOrigen.transform.position, transform.rotation);
+            while (animator.GetCurrentAnimatorStateInfo(0).normalizedTime < 1f)
+            {
+
+                yield return null;
+            }
+            animator.Play("idol", 0, 0f);
+           
 
             yield return new WaitForSeconds(0.5f);
 

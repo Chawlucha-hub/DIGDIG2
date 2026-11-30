@@ -10,14 +10,15 @@ public class skeletpill : MonoBehaviour
     [SerializeField] private int speed = 7;
     [SerializeField] private float damage = 5f;
     [SerializeField] public Animator animator;
-    private bool destrying = false;
+    [SerializeField] private bool destrying = false;
     [SerializeField] private  LayerMask enemyLayer;
+    
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
 
-        direktion = transform.right;
+        direktion = transform.up;
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
     }
@@ -31,6 +32,7 @@ public class skeletpill : MonoBehaviour
         } else
         {
             rb.linearVelocity = direktion * 0;
+            rb.simulated = false;
         }
        
 
@@ -39,13 +41,17 @@ public class skeletpill : MonoBehaviour
     private IEnumerator OnCollisionEnter2D(Collision2D collision)
     {
         finde = collision.gameObject;
-        destrying = true;
+        
+        
 
         if (finde.layer != enemyLayer)
         {
+            destrying = true;
+            Debug.Log("hit " + finde);
+            
             if (finde.tag == "Player")
             {
-                finde.GetComponent<movment>().health -= damage;
+                playeratakskript.attackDeDisider(damage, gameObject, finde);
             }
             //animator.Play("slut", 0, 0f);
             //yield return null;
@@ -60,7 +66,7 @@ public class skeletpill : MonoBehaviour
             //    yield return null;
             //}
             yield return new WaitForSeconds(5f);
-
+            
             Destroy(gameObject);
             
         }

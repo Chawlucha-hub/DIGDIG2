@@ -1,0 +1,455 @@
+fileFormatVersion: 2
+guid: 433f38b0543e2354ab1facaf14ec6665
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -572820146133131607
+    second: Skeleton_sprite_sheet_0
+  - first:
+      213: -5065862822447999411
+    second: Skeleton_sprite_sheet_1
+  - first:
+      213: 8953693750612855625
+    second: Skeleton_sprite_sheet_2
+  - first:
+      213: -1123903591442398783
+    second: Skeleton_sprite_sheet_3
+  - first:
+      213: 7048490122135539743
+    second: Skeleton_sprite_sheet_4
+  - first:
+      213: 1578956206579913164
+    second: Skeleton_sprite_sheet_5
+  - first:
+      213: -3992854448693344850
+    second: Skeleton_sprite_sheet_6
+  - first:
+      213: 2350902804565353574
+    second: Skeleton_sprite_sheet_7
+  - first:
+      213: -8775135847683484359
+    second: Skeleton_sprite_sheet_8
+  - first:
+      213: -8581344845154065880
+    second: Skeleton_sprite_sheet_9
+  - first:
+      213: 8690815442056342441
+    second: Skeleton_sprite_sheet_10
+  - first:
+      213: -4491025265960423220
+    second: Skeleton_sprite_sheet_11
+  - first:
+      213: -6734903530103049660
+    second: Skeleton_sprite_sheet_12
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_0
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 161
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae1c8dac1fec08f0800000000000000
+      internalID: -572820146133131607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_1
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 162
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4611236a9072b9b0800000000000000
+      internalID: -5065862822447999411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_2
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 171
+        width: 58
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b0ae80709e14c70800000000000000
+      internalID: 8953693750612855625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_3
+      rect:
+        serializedVersion: 2
+        x: 235
+        y: 165
+        width: 30
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c14a4663a71760f0800000000000000
+      internalID: -1123903591442398783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_4
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 157
+        width: 25
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f101dbceb6441d160800000000000000
+      internalID: 7048490122135539743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_5
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 157
+        width: 29
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc11811ed4499e510800000000000000
+      internalID: 1578956206579913164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 171
+        width: 52
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea58bc1b8088698c0800000000000000
+      internalID: -3992854448693344850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_7
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 160
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664669725a510a020800000000000000
+      internalID: 2350902804565353574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 87
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935970f6074783680800000000000000
+      internalID: -8775135847683484359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 8
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82266794450f8e880800000000000000
+      internalID: -8581344845154065880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_10
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 6
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab6f30499afb9870800000000000000
+      internalID: 8690815442056342441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_11
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 8
+        width: 45
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0ff19a05caca1c0800000000000000
+      internalID: -4491025265960423220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Skeleton_sprite_sheet_12
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 19
+        width: 10
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 442fea32ce0d882a0800000000000000
+      internalID: -6734903530103049660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Skeleton_sprite_sheet_0: -572820146133131607
+      Skeleton_sprite_sheet_1: -5065862822447999411
+      Skeleton_sprite_sheet_10: 8690815442056342441
+      Skeleton_sprite_sheet_11: -4491025265960423220
+      Skeleton_sprite_sheet_12: -6734903530103049660
+      Skeleton_sprite_sheet_2: 8953693750612855625
+      Skeleton_sprite_sheet_3: -1123903591442398783
+      Skeleton_sprite_sheet_4: 7048490122135539743
+      Skeleton_sprite_sheet_5: 1578956206579913164
+      Skeleton_sprite_sheet_6: -3992854448693344850
+      Skeleton_sprite_sheet_7: 2350902804565353574
+      Skeleton_sprite_sheet_8: -8775135847683484359
+      Skeleton_sprite_sheet_9: -8581344845154065880
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
