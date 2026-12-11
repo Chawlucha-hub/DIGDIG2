@@ -14,15 +14,7 @@ public class inventoryskript : MonoBehaviour
     playeratakskript playeratakskript;
    
 
-    void Start()
-    {
-        // Skapa ett svärd och lägg till det i inventoryt för att testa
-        Sword ironSword = new Sword("Järnsvärd", 15);
-        AddItem(ironSword);
-
-        // Testa att använda föremålet
-        playerInventory[0].Use();
-    }
+    
 
     public void AddItem(Item newItem)
     {

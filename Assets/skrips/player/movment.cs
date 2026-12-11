@@ -123,6 +123,13 @@ public class movment : MonoBehaviour
             playeratakskript.isBlocing = false;
             
         }
+
+        Collider2D musehit = Physics2D.OverlapPoint(mouseWorldPos);
+        if (musehit.tag == "chest")
+        {
+           sorwdkreater sorwdkreater =  musehit.GetComponent<sorwdkreater>();
+            
+        }
     }
 
     private void FixedUpdate()
