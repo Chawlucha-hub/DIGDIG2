@@ -17,6 +17,7 @@ public class movment : MonoBehaviour
     [SerializeField] public float health = 100f;
     [SerializeField] private GameObject healthBar;
     private Vector3 healthBarPos;
+    [SerializeField] private GameObject inventry;
     
     //progekttiol
     [SerializeField] private GameObject progetileOrigen;
@@ -125,11 +126,27 @@ public class movment : MonoBehaviour
         }
 
         Collider2D musehit = Physics2D.OverlapPoint(mouseWorldPos);
-        if (musehit.tag == "chest")
-        {
-           sorwdkreater sorwdkreater =  musehit.GetComponent<sorwdkreater>();
-            
+
+        if (musehit != null) {
+
+            if ((musehit.tag == "chest")&&inputActions.Player.intrakt.IsPressed())
+            {
+                Debug.Log("mosehitchest");
+                sorwdkreater sorwdkreater = musehit.GetComponent<sorwdkreater>();
+                sorwdkreater.sordcreter();
+
+            }
+            if (musehit.tag == "equipables")
+            {
+                if (inputActions.Player.intrakt.IsPressed())
+                {
+                    GameObject pickup = musehit.gameObject;
+                    inventoryskript inventoryskript = inventry.GetComponent<inventoryskript>();
+                    inventoryskript.AddItem(pickup);
+                }
+            }
         }
+
     }
 
     private void FixedUpdate()

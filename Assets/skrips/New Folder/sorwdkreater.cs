@@ -59,7 +59,7 @@ public class sorwdkreater : MonoBehaviour
         }
 
         // 1. Skapa objektet i scenen (om du inte har en prefab ännu kan du byta raden mot: GameObject nyttSvard = GameObject.CreatePrimitive(PrimitiveType.Cube);)
-        GameObject nyttSvard = Instantiate(swordPrefab, transform.position, Quaternion.identity);
+        GameObject nyttSvard = Instantiate(swordPrefab, transform.position + new Vector3(0f,-1f,0f), Quaternion.identity);
         nyttSvard.name = sordName;
 
         // 2. Hämta (eller lägg till) SwordStats-komponenten på det nya objektet

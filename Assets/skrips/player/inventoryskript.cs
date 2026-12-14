@@ -1,67 +1,88 @@
-using System.Collections.Generic; // Behövs för att kunna använda List<>
+using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI; // Behövs för att kunna styra Button i kod
+using TMPro;
 
-// ": MonoBehaviour" gör att du kan dra skriptet till ett GameObject i Unity
 public class inventoryskript : MonoBehaviour
 {
-    // Tala om vilken typ listan ska hålla inom < > och avsluta med ()
-    public List<Item> playerInventory = new List<Item>();
-    public List<Item> playerequipt = new List<Item>()
-    {
+    public List<GameObject> playerInventory = new List<GameObject>();
+    public List<GameObject> playerequipt = new List<GameObject>();
 
-    };
+    [Header("UI-kopplingar")]
+    public Transform contentParent; // Dra in Scroll View -> Viewport -> Content hit
+    public GameObject itemPrefab;   // Dra in din rad-prefab hit
 
     playeratakskript playeratakskript;
-   
 
-    
+    void Start()
+    {
+        UpdateUI();
+    }
 
-    public void AddItem(Item newItem)
+    public void AddItem(GameObject newItem)
     {
         playerInventory.Add(newItem);
         Debug.Log("Plockade upp: " + newItem.name);
+        UpdateUI();
     }
 
-    public void RemoveItem(Item itemToRemove)
+    public void RemoveItem(GameObject itemToRemove)
     {
         if (playerInventory.Contains(itemToRemove))
         {
             playerInventory.Remove(itemToRemove);
             Debug.Log("Tog bort: " + itemToRemove.name);
+            UpdateUI();
         }
     }
-}
 
-// Lägg Item och Sword utanför inventoryskript så att andra skript också kommer åt dem
-public abstract class Item
-{
-    public string name;
-    public string type;
-    public int damechMulti;
-
-    // Konstruktor: körs när ett nytt föremål skapas
-    public Item(string itemName, string itemType)
+    public void EquipItem(GameObject itemToEquip)
     {
-        name = itemName;
-        type = itemType;
+        if (playerInventory.Contains(itemToEquip))
+        {
+            // Valfritt: Om spelaren bara får ha ETT föremål utrustat åt gången,
+            // avkommentera raderna nedan för att skicka tillbaka det gamla till inventoryt:
+            /*
+            if (playerequipt.Count > 0)
+            {
+                playerInventory.Add(playerequipt[0]);
+                playerequipt.Clear();
+            }
+            */
+
+            playerInventory.Remove(itemToEquip);
+            playerequipt.Add(itemToEquip);
+
+            Debug.Log("Utrustade: " + itemToEquip.name);
+            UpdateUI(); // Ritar om listan så det utrustade föremålet försvinner därifrån
+        }
     }
 
-    // Alla föremål som ärver från Item måste bestämma vad som händer när de används
-    public abstract void Use();
-}
-
-public class Sword : Item
-{
-    public int damage;
-
-    // ": base(...)" skickar namn och typ vidare till Item
-    public Sword(string itemName, int swordDamage) : base(itemName, "Vapen")
+    public void UpdateUI()
     {
-        
-    }
+        foreach (Transform child in contentParent)
+        {
+            Destroy(child.gameObject);
+        }
 
-    public override void Use()
-    {
-       
+        foreach (GameObject item in playerInventory)
+        {
+            if (item == null) continue;
+
+            GameObject row = Instantiate(itemPrefab, contentParent);
+            TMP_Text label = row.GetComponentInChildren<TMP_Text>();
+
+            if (label != null)
+            {
+                label.text = item.name.Replace("(Clone)", "");
+            }
+
+            // Hämta Button-komponenten på raden och koppla klicket till just detta föremål
+            Button button = row.GetComponent<Button>();
+            if (button != null)
+            {
+                button.onClick.AddListener(() => EquipItem(item));
+            }
+        }
     }
 }

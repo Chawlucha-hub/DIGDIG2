@@ -131,6 +131,16 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""interactions"": """",
                     ""initialStateCheck"": true,
                     ""priority"": 0
+                },
+                {
+                    ""name"": ""intrakt"",
+                    ""type"": ""Button"",
+                    ""id"": ""d518783e-eb6c-4a1d-a261-f04d087d4507"",
+                    ""expectedControlType"": """",
+                    ""processors"": """",
+                    ""interactions"": """",
+                    ""initialStateCheck"": false,
+                    ""priority"": 0
                 }
             ],
             ""bindings"": [
@@ -243,6 +253,17 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
                     ""action"": ""block"",
                     ""isComposite"": false,
                     ""isPartOfComposite"": false
+                },
+                {
+                    ""name"": """",
+                    ""id"": ""442bef1a-7e47-41ca-b3d8-d4cfeca6a601"",
+                    ""path"": ""<Keyboard>/f"",
+                    ""interactions"": """",
+                    ""processors"": """",
+                    ""groups"": """",
+                    ""action"": ""intrakt"",
+                    ""isComposite"": false,
+                    ""isPartOfComposite"": false
                 }
             ]
         }
@@ -255,6 +276,7 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         m_Player_Attack = m_Player.FindAction("Attack", throwIfNotFound: true);
         m_Player_magiskeatakr = m_Player.FindAction("magiske atakr", throwIfNotFound: true);
         m_Player_block = m_Player.FindAction("block", throwIfNotFound: true);
+        m_Player_intrakt = m_Player.FindAction("intrakt", throwIfNotFound: true);
     }
 
     ~@PlayerInputActions()
@@ -339,6 +361,7 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
     private readonly InputAction m_Player_Attack;
     private readonly InputAction m_Player_magiskeatakr;
     private readonly InputAction m_Player_block;
+    private readonly InputAction m_Player_intrakt;
     /// <summary>
     /// Provides access to input actions defined in input action map "Player".
     /// </summary>
@@ -366,6 +389,10 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// Provides access to the underlying input action "Player/block".
         /// </summary>
         public InputAction @block => m_Wrapper.m_Player_block;
+        /// <summary>
+        /// Provides access to the underlying input action "Player/intrakt".
+        /// </summary>
+        public InputAction @intrakt => m_Wrapper.m_Player_intrakt;
         /// <summary>
         /// Provides access to the underlying input action map instance.
         /// </summary>
@@ -404,6 +431,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @block.started += instance.OnBlock;
             @block.performed += instance.OnBlock;
             @block.canceled += instance.OnBlock;
+            @intrakt.started += instance.OnIntrakt;
+            @intrakt.performed += instance.OnIntrakt;
+            @intrakt.canceled += instance.OnIntrakt;
         }
 
         /// <summary>
@@ -427,6 +457,9 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
             @block.started -= instance.OnBlock;
             @block.performed -= instance.OnBlock;
             @block.canceled -= instance.OnBlock;
+            @intrakt.started -= instance.OnIntrakt;
+            @intrakt.performed -= instance.OnIntrakt;
+            @intrakt.canceled -= instance.OnIntrakt;
         }
 
         /// <summary>
@@ -495,5 +528,12 @@ public partial class @PlayerInputActions: IInputActionCollection2, IDisposable
         /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
         /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
         void OnBlock(InputAction.CallbackContext context);
+        /// <summary>
+        /// Method invoked when associated input action "intrakt" is either <see cref="UnityEngine.InputSystem.InputAction.started" />, <see cref="UnityEngine.InputSystem.InputAction.performed" /> or <see cref="UnityEngine.InputSystem.InputAction.canceled" />.
+        /// </summary>
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.started" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.performed" />
+        /// <seealso cref="UnityEngine.InputSystem.InputAction.canceled" />
+        void OnIntrakt(InputAction.CallbackContext context);
     }
 }
